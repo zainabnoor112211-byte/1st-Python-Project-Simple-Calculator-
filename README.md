@@ -2,8 +2,6 @@
 A simple Python calculator that performs basic arithmetic operations.
  # Simple Calculator
 
-This is a beginner-friendly Python project created in Jupyter Notebook.
-
 ## Features
 - Takes two numbers as input
 - Performs Addition
